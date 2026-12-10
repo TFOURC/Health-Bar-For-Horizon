@@ -1,0 +1,15 @@
+id = "hp_bar"
+name = "Health Bar Mod"
+version = "0.1.0"
+api = "0.2"
+side = "both"
+capabilities = ["registries"]
+
+[wasm]
+sha512 = "c5eb2f3e4a90eb31944bae0ec585a0c8f2b445ff772715152b20ac8327da6ea06d627cb40321cc201664b3acc6143c5328fceac2c727b6b6afd58c3ce22963e0"
+toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"
+
+
+
+
+

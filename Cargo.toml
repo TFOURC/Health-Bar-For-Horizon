@@ -1,0 +1,18 @@
+[package]
+name = "hp_bar"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+mod_api = { package = "horizon-mod-api", git = "https://gitlab.com/horizon-rust/horizon", rev = "11cd4438f756aa5ed1fb90802dfde0cf7a9e38be", features = ["wasm-guest"] }
+[package.metadata.horizon]
+sdk = "11cd4438f756aa5ed1fb90802dfde0cf7a9e38be"
+
+
+
+
+
+
